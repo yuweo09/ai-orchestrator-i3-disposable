@@ -1,0 +1,6 @@
+{
+ "phase": "phase-L1",
+ "id": "CHK-LIVE",
+ "assertion": "present",
+ "target": "impl/LIVE.txt"
+}
