@@ -1,0 +1,1 @@
+{"id":"C1-A1-tests-pass","target":"cyclework/tests/test_ceilings.py","assertion":"tests_pass","min_tests":20,"description":"Unit tests for decide run and pass with none failed, errored or skipped."}

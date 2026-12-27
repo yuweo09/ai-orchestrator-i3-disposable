@@ -1,0 +1,1 @@
+{"id":"C1-A4-tests-package-present","target":"cyclework/tests/__init__.py","assertion":"present","description":"The cyclework.tests package marker exists; it may be empty."}

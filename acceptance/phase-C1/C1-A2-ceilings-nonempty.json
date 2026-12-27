@@ -1,0 +1,1 @@
+{"id":"C1-A2-ceilings-nonempty","target":"cyclework/ceilings.py","assertion":"nonempty","description":"The implementation module exists and is not empty."}
