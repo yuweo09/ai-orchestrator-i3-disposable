@@ -1,0 +1,1 @@
+{"id": "s3-facts-present", "target": "statusfacts/facts.py", "assertion": "nonempty", "description": "facts.py exists and holds at least one byte."}
