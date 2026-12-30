@@ -1,0 +1,1 @@
+{"id": "s3-tests-pass", "target": "statusfacts/tests/test_facts.py", "assertion": "tests_pass", "min_tests": 8, "description": "The statusfacts test module runs in the confined verifier, at least 8 tests run and all pass; whether they assert the S3-R7 cases is judged by the implementation reviewers."}
