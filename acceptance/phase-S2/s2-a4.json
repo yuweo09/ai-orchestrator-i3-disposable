@@ -1,0 +1,1 @@
+{"id":"S2-A4","target":"statusfacts/__init__.py","assertion":"nonempty","description":"package marker exists and is not empty"}
