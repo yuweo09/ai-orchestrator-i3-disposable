@@ -1,0 +1,1 @@
+{"id":"S2-A3","target":"statusfacts/__main__.py","assertion":"nonempty","description":"command entry exists and holds content"}
