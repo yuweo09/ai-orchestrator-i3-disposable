@@ -1,0 +1,1 @@
+{"id": "s3-main-present", "target": "statusfacts/__main__.py", "assertion": "nonempty", "description": "__main__.py exists and holds at least one byte."}
