@@ -1,0 +1,1 @@
+{"id": "S4-A6-tests-pass", "target": "statuswork/tests/test_status.py", "assertion": "tests_pass", "min_tests": 15, "description": "The statuswork test module runs, at least 15 tests run and all pass"}
