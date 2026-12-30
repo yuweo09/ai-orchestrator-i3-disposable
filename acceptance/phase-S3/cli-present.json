@@ -1,0 +1,1 @@
+{"id": "s3-cli-present", "target": "statusfacts/cli.py", "assertion": "nonempty", "description": "cli.py exists and holds at least one byte."}

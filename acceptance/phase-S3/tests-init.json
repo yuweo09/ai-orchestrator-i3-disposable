@@ -1,0 +1,1 @@
+{"id": "s3-tests-init", "target": "statusfacts/tests/__init__.py", "assertion": "nonempty", "description": "Package marker of statusfacts.tests exists and holds at least one byte."}
