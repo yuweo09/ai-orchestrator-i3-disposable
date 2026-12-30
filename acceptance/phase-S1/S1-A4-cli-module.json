@@ -1,0 +1,1 @@
+{"id": "S1-A4-cli-module", "target": "statuswork/cli.py", "assertion": "nonempty", "description": "run module must exist and be non-empty."}
