@@ -1,0 +1,1 @@
+{"id":"S2-A2","target":"statusfacts/cli.py","assertion":"nonempty","description":"run module exists and holds content"}
