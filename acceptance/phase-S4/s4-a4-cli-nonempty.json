@@ -1,0 +1,1 @@
+{"id": "S4-A4-cli-nonempty", "target": "statuswork/cli.py", "assertion": "nonempty", "description": "cli.py exists and holds content"}
