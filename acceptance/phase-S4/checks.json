@@ -1,0 +1,1 @@
+{"checks": ["S4-A1-init-nonempty", "S4-A2-tests-init-nonempty", "S4-A3-report-nonempty", "S4-A4-cli-nonempty", "S4-A5-main-nonempty", "S4-A6-tests-pass"], "phase": "phase-S4"}
