@@ -1,0 +1,1 @@
+{"id":"S2-A6","target":"statusfacts/tests/test_facts.py","assertion":"tests_pass","min_tests":6,"description":"statusfacts tests run in the confined verifier and all pass"}
