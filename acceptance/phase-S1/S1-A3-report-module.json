@@ -1,0 +1,1 @@
+{"id": "S1-A3-report-module", "target": "statuswork/report.py", "assertion": "nonempty", "description": "summarize module must exist and be non-empty."}
