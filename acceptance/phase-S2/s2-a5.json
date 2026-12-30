@@ -1,0 +1,1 @@
+{"id":"S2-A5","target":"statusfacts/tests/__init__.py","assertion":"nonempty","description":"tests package marker exists and is not empty"}
