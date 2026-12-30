@@ -1,0 +1,1 @@
+{"id": "S1-A6-tests-pass", "target": "statuswork/tests/test_report.py", "assertion": "tests_pass", "min_tests": 8, "description": "The unittest module runs in the confined verifier with at least 8 tests and all pass."}
