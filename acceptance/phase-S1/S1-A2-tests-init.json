@@ -1,0 +1,1 @@
+{"id": "S1-A2-tests-init", "target": "statuswork/tests/__init__.py", "assertion": "nonempty", "description": "Tests package marker must exist and hold at least one byte."}

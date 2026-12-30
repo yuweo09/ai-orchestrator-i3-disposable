@@ -1,0 +1,1 @@
+{"id": "S1-A1-pkg-init", "target": "statuswork/__init__.py", "assertion": "nonempty", "description": "Package marker must exist and hold at least one byte."}

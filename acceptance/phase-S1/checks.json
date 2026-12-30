@@ -1,0 +1,1 @@
+{"checks": ["S1-A1-pkg-init", "S1-A2-tests-init", "S1-A3-report-module", "S1-A4-cli-module", "S1-A5-main-module", "S1-A6-tests-pass"], "phase": "phase-S1"}

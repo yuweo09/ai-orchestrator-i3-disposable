@@ -1,0 +1,1 @@
+{"id": "S1-A5-main-module", "target": "statuswork/__main__.py", "assertion": "nonempty", "description": "Command entry module must exist and be non-empty."}
