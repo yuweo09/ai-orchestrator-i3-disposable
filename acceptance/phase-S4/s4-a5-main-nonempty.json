@@ -1,0 +1,1 @@
+{"id": "S4-A5-main-nonempty", "target": "statuswork/__main__.py", "assertion": "nonempty", "description": "__main__.py exists and holds content"}
