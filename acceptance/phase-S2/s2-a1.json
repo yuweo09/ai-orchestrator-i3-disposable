@@ -1,0 +1,1 @@
+{"id":"S2-A1","target":"statusfacts/facts.py","assertion":"nonempty","description":"gather module exists and holds content"}
