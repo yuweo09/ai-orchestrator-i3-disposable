@@ -1,0 +1,1 @@
+{"checks": ["s3-pkg-init", "s3-tests-init", "s3-facts-present", "s3-cli-present", "s3-main-present", "s3-tests-pass"], "phase": "phase-S3"}
